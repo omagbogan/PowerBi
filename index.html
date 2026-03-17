@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyse de Microsoft Power BI</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>La Business Intelligence à la portée de tous : Analyse de Microsoft Power BI</h1>
+        <p>Transformer les données brutes en décisions stratégiques grâce à la visualisation interactive</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>1. Introduction</h2>
+
+            <p>Dans l'ère numérique actuelle, les entreprises génèrent une quantité massive de données chaque seconde.
+                Cependant, posséder des données est inutile si l'on ne peut pas les interpréter. C’est ici qu’intervient
+                la Business Intelligence (BI) ou informatique décisionnelle.</p>
+
+            <p>Microsoft Power BI s'est imposé comme le leader du marché en permettant aux organisations de centraliser,
+                d'analyser et de visualiser leurs informations. L'importance de cet outil réside dans sa capacité à
+                démocratiser l'accès à l'information : il ne s'agit plus d'attendre un rapport statique du service
+                informatique, mais de permettre à chaque collaborateur de piloter son activité en temps réel.</p>
+        </section>
+
+        <section>
+            <h2>2. Définition du concept principal</h2>
+
+            <p>Power BI est une solution d'analyse de données développée par Microsoft. Il s'agit d'une plateforme de
+                "Self-Service BI", ce qui signifie qu'elle est conçue pour être utilisée aussi bien par des analystes de
+                données que par des profils non techniques (commerciaux, RH, gestionnaires).</p>
+
+            <p>Contrairement à un simple tableur comme Excel, Power BI est optimisé pour :</p>
+
+            <ul>
+                <li>Gérer des volumes de données extrêmement importants (plusieurs millions de lignes).</li>
+                <li>Connecter des sources de données disparates (un fichier Excel, une base de données SQL et une page
+                    web) au sein d'un même rapport.</li>
+                <li>Offrir une interactivité totale (cliquer sur un élément d'un graphique filtre automatiquement tous
+                    les autres).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Fonctionnement du système : Étape par étape</h2>
+
+            <p>Le flux de travail dans Power BI suit généralement un processus logique appelé "chaîne de valeur de la
+                donnée", décomposé en cinq étapes clés : 1- La Connexion (Get Data) : L'utilisateur connecte l'outil à
+                ses sources de données (fichiers locaux, services cloud comme Azure ou Google Analytics, ou bases de
+                données d'entreprise).</p>
+
+            <p>2- La Transformation (Power Query) : C'est l'étape de "nettoyage". On supprime les colonnes inutiles, on
+                corrige les erreurs de saisie et on formate les données pour qu'elles soient exploitables.</p>
+
+            <p>3- La Modélisation : On définit des relations entre les différentes tables de données. C'est ici que l'on
+                crée des calculs personnalisés en utilisant le langage DAX (Data Analysis Expressions). Par exemple,
+                pour calculer une marge :</p>
+
+            <code>
+Marge = SUM(Ventes[Total]) - SUM(Ventes[Cout])
+</code>
+
+            <p>4- La Visualisation : L'utilisateur glisse-dépose des éléments visuels (histogrammes, cartes
+                géographiques, jauges) sur un canevas pour créer un tableau de bord.</p>
+
+            <p>5- La Publication et le Partage : Le rapport est publié sur le cloud (Power BI Service) pour être
+                consulté par d'autres utilisateurs via un navigateur web ou une application mobile.</p>
+
+        </section>
+
+        <section>
+            <h2>4. Outils et technologies utilisés</h2>
+
+            <p>L'écosystème Power BI se compose de plusieurs briques technologiques complémentaires :</p>
+
+            <ul>
+                <li>Power BI Desktop : L'application gratuite installée sur ordinateur pour créer les rapports et
+                    transformer les données.</li>
+                <li>Power BI Service (SaaS) : La plateforme en ligne sécurisée pour héberger, partager et collaborer sur
+                    les tableaux de bord.</li>
+                <li>Power BI Mobile : Une application permettant de consulter ses indicateurs de performance (KPI) sur
+                    smartphone ou tablette.</li>
+                <li>Power Query : Le moteur de traitement de données intégré (utilisant le langage M).</li>
+                <li>Moteur de base de données en mémoire (VertiPaq) : Une technologie de compression ultra-performante
+                    qui permet de charger des fichiers massifs de manière fluide.</li>
+            </ul>
+
+        </section>
+
+        <section>
+            <h2>5. Exemples d'utilisation dans différents domaines</h2>
+
+            <ul>
+                <li>Finance : Suivi du chiffre d'affaires en temps réel, analyse des écarts budgétaires et gestion de la
+                    trésorerie.</li>
+                <li>Marketing : Analyse du retour sur investissement (ROI) des campagnes publicitaires sur les réseaux
+                    sociaux.</li>
+                <li>Ressources Humaines : Suivi du taux de rotation du personnel (turnover), gestion des formations et
+                    analyse de la parité.</li>
+                <li>Logistique : Optimisation des stocks et suivi des délais de livraison des fournisseurs.</li>
+            </ul>
+
+        </section>
+
+        <section>
+            <h2>6. Cas pratique : Optimisation d'un réseau de vente</h2>
+
+            <p>Prenons l'exemple d'une chaîne de magasins de sport qui souhaite analyser ses ventes nationales.</p>
+
+            <p>La problématique : Le directeur commercial reçoit des fichiers Excel de chaque magasin chaque semaine, ce
+                qui rend la consolidation longue et sujette aux erreurs.</p>
+
+            <p>La solution Power BI :</p>
+
+            <ul>
+                <li>Automatisation : Power BI est configuré pour lire automatiquement tous les fichiers déposés dans un
+                    dossier partagé.</li>
+                <li>Visualisation géographique : Une carte interactive affiche les ventes par ville. En cliquant sur une
+                    ville, le rapport montre instantanément les produits les plus vendus dans cette zone.</li>
+                <li>Détection de tendances : Grâce aux fonctions d'intelligence artificielle intégrées, Power BI
+                    identifie que les ventes de vélos augmentent de 20% dès que la température dépasse 15°C, permettant
+                    d'anticiper les stocks.</li>
+            </ul>
+
+        </section>
+
+        <section>
+            <h2>7. Limites ou défis de la technologie</h2>
+
+            <ul>
+                <li>Courbe d'apprentissage du DAX : Si la création de graphiques simples est intuitive, la maîtrise des
+                    formules complexes (DAX) demande un investissement en temps réel.</li>
+                <li>Dépendance à l'écosystème Windows : Power BI Desktop n'est pas disponible nativement sur macOS, ce
+                    qui oblige les utilisateurs d'Apple à utiliser des solutions de virtualisation.</li>
+                <li>Gouvernance des données : La facilité de partage peut entraîner une prolifération de rapports
+                    contradictoires si l'entreprise ne met pas en place des règles strictes de certification des
+                    données.</li>
+                <li>Coûts de licence : Bien que Desktop soit gratuit, le partage sécurisé nécessite une licence "Pro" ou
+                    "Premium", ce qui peut représenter un coût significatif pour les grandes organisations.</li>
+            </ul>
+
+        </section>
+
+        <section>
+            <h2>8. Conclusion</h2>
+
+            <p>Microsoft Power BI a révolutionné la manière dont les organisations interagissent avec leurs données. En
+                combinant une interface conviviale avec des capacités de traitement de données industrielles, il permet
+                de passer d'une gestion intuitive à une gestion basée sur les faits.</p>
+
+            <p>Pour un débutant, la clé de la réussite réside dans la compréhension du cycle de la donnée : de la source
+                brute à l'indicateur visuel. Malgré la complexité potentielle de ses langages avancés (M et DAX), Power
+                BI reste aujourd'hui l'outil de référence pour quiconque souhaite donner une voix à ses données et
+                éclairer ses prises de décisions</p>
+
+        </section>
+
+    </div>
+
+    <footer>
+        Page web pédagogique sur Microsoft Power BI
+    </footer>
+
+</body>
+
+</html>
